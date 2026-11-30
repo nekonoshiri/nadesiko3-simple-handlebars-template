@@ -47,7 +47,7 @@
     "@rollup/plugin-commonjs": "^29.0.3",
     "@rollup/plugin-node-resolve": "^16.0.2",
     "@rollup/plugin-terser": "^1.0.2",
-    "eslint": "^10.14.0",
+    "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.8",
     "globals": "^17.14.0",
     "nadesiko3": "^3.8.9",
