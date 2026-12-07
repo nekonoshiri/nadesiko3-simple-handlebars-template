@@ -37,7 +37,7 @@ jobs:
           persist-credentials: false
 
       - name: Node.js/npm のセットアップと依存関係のインストール
-        uses: ./.github/actions/setup-npm
+        uses: $/.github/actions/setup-npm
 
       - name: npm レジストリへ publish
         run: npm publish --provenance
