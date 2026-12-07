@@ -25,7 +25,7 @@ jobs:
           persist-credentials: false
 
       - name: Node.js/npm のセットアップと依存関係のインストール
-        uses: ./.github/actions/setup-npm
+        uses: $/.github/actions/setup-npm
 
       - name: テストの実行
         run: npm run test:cnako
@@ -43,7 +43,7 @@ jobs:
           persist-credentials: false
 
       - name: Node.js/npm のセットアップと依存関係のインストール
-        uses: ./.github/actions/setup-npm
+        uses: $/.github/actions/setup-npm
 
       - name: Playwright が使用するテスト用のブラウザをインストール
         run: npx playwright install --with-deps

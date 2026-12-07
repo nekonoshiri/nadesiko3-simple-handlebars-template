@@ -25,7 +25,7 @@ jobs:
           persist-credentials: false
 
       - name: Node.js/npm のセットアップと依存関係のインストール
-        uses: ./.github/actions/setup-npm
+        uses: $/.github/actions/setup-npm
 
       - name: wnako ランタイム用のバンドルの生成
         run: npm run build

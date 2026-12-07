@@ -25,7 +25,7 @@ jobs:
           persist-credentials: false
 
       - name: Node.js/npm のセットアップと依存関係のインストール
-        uses: ./.github/actions/setup-npm
+        uses: $/.github/actions/setup-npm
 
       - name: ファイルが適切に整形されているかの確認
         run: npm run format:check
